@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Form</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <div class="profile-card">
+
+            <h1>Student Form</h1>
+
+            <input type="text"
+                   id="firstName"
+                   placeholder="First Name">
+
+            <input type="text"
+                   id="lastName"
+                   placeholder="Last Name">
+
+            <select id="profession">
+
+                <option value="">Select Profession</option>
+
+                <option>BS Computer Science</option>
+
+                <option>BS Engineering</option>
+
+                <option>BS Architecture</option>
+
+                <option>BS Management</option>
+
+                <option>BS AI</option>
+
+            </select>
+
+            <input type="email"
+                   id="email"
+                   placeholder="Enter Email">
+
+            <input type="password"
+                   id="password"
+                   placeholder="Enter Password">
+
+            <div class="show-password">
+
+                <input type="checkbox" id="showPass">
+
+                <label for="showPass">Show Password</label>
+
+            </div>
+
+            <button onclick="saveData()">
+                Save Profile
+            </button>
+
+            <p id="message"></p>
+
+        </div>
+
+    </div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
